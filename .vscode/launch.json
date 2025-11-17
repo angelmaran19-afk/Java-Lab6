@@ -1,0 +1,67 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Activity5",
+            "request": "launch",
+            "mainClass": "Activity5",
+            "projectName": "WS101-BSIT-3D-LAB6-MARANGE_e902ec89"
+        },
+        {
+            "type": "java",
+            "name": "Activity4",
+            "request": "launch",
+            "mainClass": "Activity4",
+            "projectName": "WS101-BSIT-3D-LAB6-MARANGE_e902ec89"
+        },
+        {
+            "type": "java",
+            "name": "Activity3",
+            "request": "launch",
+            "mainClass": "Activity3",
+            "projectName": "WS101-BSIT-3D-LAB6-MARANGE_e902ec89"
+        },
+        {
+            "type": "java",
+            "name": "Activity2",
+            "request": "launch",
+            "mainClass": "Activity2",
+            "projectName": "WS101-BSIT-3D-LAB6-MARANGE_e902ec89"
+        },
+        {
+            "type": "java",
+            "name": "Activity1",
+            "request": "launch",
+            "mainClass": "Activity1",
+            "projectName": "WS101-BSIT-3D-LAB6-MARANGE_e902ec89"
+        },
+        {
+            "type": "java",
+            "name": "Program5",
+            "request": "launch",
+            "mainClass": "Program5",
+            "projectName": "WS101-BSIT-3D-LAB6-MARANGE_e902ec89"
+        },
+        {
+            "type": "java",
+            "name": "Program2",
+            "request": "launch",
+            "mainClass": "Program2",
+            "projectName": "WS101-BSIT-3D-LAB6-MARANGE_e902ec89"
+        },
+        {
+            "type": "java",
+            "name": "Program1",
+            "request": "launch",
+            "mainClass": "Program1",
+            "projectName": "WS101-BSIT-3D-LAB6-MARANGE_e902ec89"
+        },
+        {
+            "type": "vscode-edge-devtools.debug",
+            "request": "launch",
+            "name": "Launch Microsoft Edge and open the Edge DevTools",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}
